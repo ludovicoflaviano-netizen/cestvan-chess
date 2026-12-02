@@ -1,5 +1,5 @@
 {
-  "name": "cestvan-chess",
+  "name": "chessvan",
   "version": "1.0.0",
   "description": "Chessvan — offline chess app with the Cestvan local AI",
   "main": "electron/main.cjs",
@@ -35,7 +35,7 @@
         "nsis",
         "portable"
       ],
-      "artifactName": "Cestvan-Chess-${version}-${arch}.${ext}"
+      "artifactName": "Chessvan-${version}-${arch}.${ext}"
     },
     "nsis": {
       "oneClick": false,
