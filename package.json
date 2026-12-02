@@ -34,8 +34,7 @@
       "target": [
         "nsis",
         "portable"
-      ],
-      "artifactName": "Chessvan-${version}-${arch}.${ext}"
+      ]
     },
     "nsis": {
       "oneClick": false,
