@@ -1,6 +1,8 @@
 import fs from "node:fs";
 import vm from "node:vm";
-import Chess from "chess.js";
+import { createRequire } from "node:module";
+const require = createRequire(import.meta.url);
+const Chess = require("chess.js").Chess;
 
 const html=fs.readFileSync("www/index.html","utf8");
 const app=fs.readFileSync("www/app.js","utf8");
