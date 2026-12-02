@@ -6,7 +6,7 @@
   "scripts": {
     "build:web": "node scripts/prepare-web.mjs",
     "start": "npm run build:web && electron .",
-    "build:win": "npm run build:web && electron-builder --win nsis portable"
+    "build:win": "npm run build:web && electron-builder --win nsis portable --publish never"
   },
   "dependencies": {
     "chess.js": "0.10.3",
