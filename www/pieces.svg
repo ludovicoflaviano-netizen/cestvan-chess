@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg"><defs>
+<g id="base"><path d="M50 8c-8 0-14 6-14 14 0 5 3 9 7 11-2 7-8 12-14 17-7 6-10 15-10 25H81c0-10-3-19-10-25-6-5-12-10-14-17 4-2 7-6 7-11C64 14 58 8 50 8Z" fill="currentColor"/><path d="M18 82h64v9H18z" fill="currentColor"/><path d="M13 92h74v8H13z" fill="currentColor"/></g>
+</defs>
+<symbol id="wk" viewBox="0 0 100 100"><path d="M44 4h12v12h12v10H56v12H44V26H32V16h12z" fill="currentColor"/><path d="M31 42h38l8 38H23zM18 82h64v8H18zM12 92h76v8H12z" fill="currentColor"/></symbol>
+<symbol id="wq" viewBox="0 0 100 100"><path d="M17 25l16 15 17-25 17 25 16-15-8 52H25zM17 17a6 6 0 1 0 0-12 6 6 0 0 0 0 12M50 10a6 6 0 1 0 0-12 6 6 0 0 0 0 12M83 17a6 6 0 1 0 0-12 6 6 0 0 0 0 12" fill="currentColor"/><path d="M22 80h56v10H22zM15 92h70v8H15z" fill="currentColor"/></symbol>
+<symbol id="wr" viewBox="0 0 100 100"><path d="M22 12h12v16H22zM44 12h12v16H44zM66 12h12v16H66zM24 30h52l-5 49H29zM18 81h64v9H18zM12 92h76v8H12z" fill="currentColor"/></symbol>
+<symbol id="wb" viewBox="0 0 100 100"><path d="M50 8c-14 0-23 10-23 23 0 8 5 14 12 18L27 79h46L61 49c7-4 12-10 12-18C73 18 64 8 50 8Z" fill="currentColor"/><path d="M44 20l12 18-12 18 12 18" fill="none" stroke="#888" stroke-width="5"/><path d="M20 81h60v9H20zM13 92h74v8H13z" fill="currentColor"/></symbol>
+<symbol id="wn" viewBox="0 0 100 100"><path d="M22 78c2-17 1-30 13-43l-4-19 19 8c18-2 28 12 27 31l-4 23z" fill="currentColor"/><path d="M48 28l17 5-9 9zM23 78h56v11H23zM14 92h72v8H14z" fill="currentColor"/><circle cx="62" cy="37" r="3" fill="#fff"/></symbol>
+<symbol id="wp" viewBox="0 0 100 100"><circle cx="50" cy="23" r="13" fill="currentColor"/><path d="M34 42h32l8 38H26zM20 82h60v9H20zM13 92h74v8H13z" fill="currentColor"/></symbol>
+<symbol id="bk" viewBox="0 0 100 100"><path d="M44 4h12v12h12v10H56v12H44V26H32V16h12z" fill="currentColor"/><path d="M31 42h38l8 38H23zM18 82h64v8H18zM12 92h76v8H12z" fill="currentColor"/></symbol>
+<symbol id="bq" viewBox="0 0 100 100"><path d="M17 25l16 15 17-25 17 25 16-15-8 52H25zM17 17a6 6 0 1 0 0-12 6 6 0 0 0 0 12M50 10a6 6 0 1 0 0-12 6 6 0 0 0 0 12M83 17a6 6 0 1 0 0-12 6 6 0 0 0 0 12" fill="currentColor"/><path d="M22 80h56v10H22zM15 92h70v8H15z" fill="currentColor"/></symbol>
+<symbol id="br" viewBox="0 0 100 100"><path d="M22 12h12v16H22zM44 12h12v16H44zM66 12h12v16H66zM24 30h52l-5 49H29zM18 81h64v9H18zM12 92h76v8H12z" fill="currentColor"/></symbol>
+<symbol id="bb" viewBox="0 0 100 100"><path d="M50 8c-14 0-23 10-23 23 0 8 5 14 12 18L27 79h46L61 49c7-4 12-10 12-18C73 18 64 8 50 8Z" fill="currentColor"/><path d="M44 20l12 18-12 18 12 18" fill="none" stroke="#888" stroke-width="5"/><path d="M20 81h60v9H20zM13 92h74v8H13z" fill="currentColor"/></symbol>
+<symbol id="bn" viewBox="0 0 100 100"><path d="M22 78c2-17 1-30 13-43l-4-19 19 8c18-2 28 12 27 31l-4 23z" fill="currentColor"/><path d="M48 28l17 5-9 9zM23 78h56v11H23zM14 92h72v8H14z" fill="currentColor"/><circle cx="62" cy="37" r="3" fill="#fff"/></symbol>
+<symbol id="bp" viewBox="0 0 100 100"><circle cx="50" cy="23" r="13" fill="currentColor"/><path d="M34 42h32l8 38H26zM20 82h60v9H20zM13 92h74v8H13z" fill="currentColor"/></symbol>
+</svg>

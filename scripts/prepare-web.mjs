@@ -1,0 +1,1 @@
+import{mkdir,copyFile,cp}from"node:fs/promises";await mkdir("www/node_modules/chess.js",{recursive:true});await copyFile("node_modules/chess.js/chess.js","www/node_modules/chess.js/chess.js");

@@ -1,0 +1,6 @@
+{
+  "appId": "com.void.cestvanchess",
+  "appName": "Cestvan Chess",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
