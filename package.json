@@ -1,7 +1,7 @@
 {
   "name": "cestvan-chess",
   "version": "1.0.0",
-  "description": "Cestvan chess game with local AI",
+  "description": "Chessvan — offline chess app with the Cestvan local AI",
   "main": "electron/main.cjs",
   "scripts": {
     "build:web": "node scripts/prepare-web.mjs",
@@ -19,8 +19,8 @@
     "electron-builder": "25.1.8"
   },
   "build": {
-    "appId": "com.cestvan.chess",
-    "productName": "Cestvan Chess",
+    "appId": "com.chessvan.app",
+    "productName": "Chessvan",
     "directories": {
       "output": "dist"
     },
