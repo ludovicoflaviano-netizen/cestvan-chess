@@ -13,7 +13,7 @@ if(!html.includes('connect-src \'none\'')) throw new Error("CSP must block all n
 if(/<(?:script|link|img)[^>]+(?:src|href)=["']https?:\/\//i.test(html)) throw new Error("Remote HTML asset found");
 if(/\b(?:fetch\s*\(|XMLHttpRequest|WebSocket\s*\()/.test(app)) throw new Error("Network API found in app runtime");
 if(!html.includes("node_modules/chess.js/chess.js")) throw new Error("Local chess rules library is not loaded");
-if(!html.includes("puzzles.js")||!fs.existsSync("www/node_modules/chess.js/chess.js")) throw new Error("Offline assets are missing");
+if(!html.includes("puzzles.js")||!fs.existsSync("node_modules/chess.js/chess.js")) throw new Error("Offline assets are missing");
 if(!pieces.includes('id="wk"')||!pieces.includes('id="bp"')) throw new Error("SVG piece set is incomplete");
 if(packageJson.dependencies["chess.js"]!=="0.10.3") throw new Error("Unexpected chess.js dependency");
 const sandbox={window:{}};
