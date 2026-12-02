@@ -3,10 +3,14 @@ import path from "node:path";
 
 const manifest = path.resolve("android/app/src/main/AndroidManifest.xml");
 let xml = await readFile(manifest, "utf8");
-const before = xml;
 xml = xml.replace(/\s*<uses-permission\b(?=[^>]*android:name="android.permission\.(?:INTERNET|ACCESS_NETWORK_STATE)")([^>]*)\/?\s*>/g, "");
-if (xml !== before) await writeFile(manifest, xml, "utf8");
-if (/android\.permission\.(?:INTERNET|ACCESS_NETWORK_STATE)/.test(xml)) {
-  throw new Error("Network permission remains in AndroidManifest.xml");
+if (!xml.includes("xmlns:tools=")) {
+  xml = xml.replace("<manifest ", '<manifest xmlns:tools="http://schemas.android.com/tools" ');
 }
-console.log("Chessvan Android build: network permissions removed.");
+const markers = [
+  '<uses-permission android:name="android.permission.INTERNET" tools:node="remove" />',
+  '<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />'
+].join("\n    ");
+xml = xml.replace("<application", markers + "\n    <application");
+await writeFile(manifest, xml, "utf8");
+console.log("Chessvan Android: INTERNET and ACCESS_NETWORK_STATE are removed during manifest merge.");
