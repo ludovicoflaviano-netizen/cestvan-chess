@@ -1,26 +1,37 @@
-# Cestvan Chess
+# Chessvan
 
-A chess.com-inspired desktop/mobile chess game featuring **Cestvan**, the taunting local chess opponent from the supplied `cestvan.js` engine.
+Chessvan is an offline chess app for Windows and Android. It uses the supplied Cestvan JavaScript chess bot as its only computer opponent.
 
-## Features
-- Image-rendered chess pieces (local SVG artwork, no Unicode chess-piece glyphs on the board)
-- 8×8 board, legal move highlighting, captures, check/checkmate and draw detection
-- Cestvan minimax/alpha-beta engine adapted from the supplied JavaScript
-- Choose White or Black, flip board, undo, hint, resign, and engine depth
-- Responsive layout for desktop and mobile
-- Windows installer/portable EXE and Android APK builds via GitHub Actions
-
-## Run locally
-```bash
-npm install
-npm start
-```
+## Included
+- Full legal chess rules: castling, en passant, promotion, check, checkmate and draws.
+- Play as White or Black against Cestvan.
+- Bullet, blitz, rapid and untimed local games.
+- Adjustable Cestvan search depth.
+- Move list, undo, hint, resign, board flip and clocks.
+- Local puzzle rush-style tactics with mate-in-one challenges.
+- Offline chess lessons covering pieces, openings, tactics and endgames.
+- Game archive and local move review with evaluation graph.
+- Custom board colors, highlights and piece appearance styles.
+- SVG image pieces (not Unicode chess glyphs), responsive UI and local settings.
+- Windows EXE and Android APK builds through GitHub Actions.
 
 ## Build
-- Windows: `npm run build:win`
-- Android: `npm run build:web && npx cap add android && npx cap sync android`, then run `./gradlew assembleDebug` inside `android/`.
+```bash
+npm install
+npm run build:win
+```
 
-GitHub Actions builds both platforms on pushes to `main` and manual runs. Download the build artifacts from the Actions run. To publish a GitHub Release with both binaries, push a version tag such as `v1.0.0`.
+Android:
+```bash
+npm install
+npm run build:web
+npx cap add android
+npx cap sync android
+cd android
+./gradlew assembleDebug
+```
 
-## Note
-The Android workflow creates the Capacitor Android project during CI. The debug APK is unsigned for Play Store distribution; it can be installed manually after enabling APK installation on your device.
+GitHub Actions builds both targets after pushes to `main`. Download the EXE and APK from the workflow's Artifacts section.
+
+## Scope
+Chessvan is intentionally offline and single-player: it does not include online rated matchmaking, multiplayer servers, clubs, global leaderboards, live coaching, or cloud Stockfish analysis. Game review uses Chessvan's own local evaluation; no Stockfish engine is bundled.
