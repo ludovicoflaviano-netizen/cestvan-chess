@@ -19,7 +19,7 @@
     "electron-builder": "25.1.8"
   },
   "build": {
-    "appId": "com.void.cestvanchess",
+    "appId": "com.cestvan.chess",
     "productName": "Cestvan Chess",
     "directories": {
       "output": "dist"
